@@ -202,3 +202,17 @@ Using Maya, a 3D modeling program, we created a model of our black box. Maya all
 <h2> Reflection </h2>
 
 During this project, I demonstrated the effective communicator trait of the NHPS portrait of a graduate. I demonstrated this by leading the group in the development of ideas, helping others when needed, and making sure everyone was on the same page. I also improved my critical thinking skills as we faced many problems while making the black box and it took a lot of thinking to find solutions. One specific example of this is when we were building the box, I made sure all of us knew how to build it and when we couldn't get a tube to stay in place, I found a solution using a cardboard support. Overall, I learned a lot during this project on communication, leadership, and perseverance. These skill will continue to help me during these kinds of projects in the future.
+
+<!-- Loads the 3D viewer from the web -->
+<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
+
+<!-- Your scene: drag to spin, scroll to zoom -->
+<model-viewer id="scene" src="media/model.glb"
+    alt="My 3D scene of the black box"
+    camera-controls autoplay shadow-intensity="0.6">
+</model-viewer>
+
+<!-- Pauses the animation, or plays it again -->
+<button onclick="const m = document.getElementById('scene'); m.paused ? m.play() : m.pause();">
+    Play / Pause
+</button>
