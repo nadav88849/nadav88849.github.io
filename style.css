@@ -44,6 +44,10 @@ img {
     max-width: 100%;   /* photos shrink to fit the page */
 }
 
+.small {max-width: 100%; border-radius: 8px;}
+   
+}
+
 /* Videos fit the page, like your images */
 video {
     max-width: 100%;
